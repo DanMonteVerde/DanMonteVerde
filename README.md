@@ -21,6 +21,6 @@ Buscando oportunidades de estágio para aprender, contribuir e crescer na área 
 
 Contato
 
-LinkedIn: https://www.linkedin.com/in/daniel-barbosa-547326395/
+LinkedIn: https://www.linkedin.com/in/daniel-barbosa-547326395/  
 Email: danielbarbosamonteverde15@gmail.com
 
