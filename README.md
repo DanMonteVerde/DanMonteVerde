@@ -1,11 +1,11 @@
 Olá, eu sou Daniel 👋
 
-🎓 Estudante de Ciência da Computação na PUC Minas
-💻 Técnico em Informática
-🚀 Interesse em programação, tecnologia e desenvolvimento de software
+🎓 Estudante de Ciência da Computação na PUC Minas  
+💻 Técnico em Informática  
+🚀 Interesse em programação, tecnologia e desenvolvimento de software  
 📚 Possuo conhecimentos em Python e atualmente sigo aprimorando habilidades em programação com C e desenvolvimento de software.
 
-## Tecnologias
+Tecnologias
 
 * Python
 * C
