@@ -3,7 +3,7 @@ Olá, eu sou Daniel 👋
 🎓 Estudante de Ciência da Computação na PUC Minas  
 💻 Técnico em Informática  
 🚀 Interesse em programação, tecnologia e desenvolvimento de software  
-📚 Possuo conhecimentos em Python e atualmente sigo aprimorando habilidades em programação com C e desenvolvimento de software.
+📚 Possuo conhecimentos em Python e atualmente sigo aprimorando habilidades em programação com C, Java e desenvolvimento de software.
 
 Tecnologias
 
@@ -15,9 +15,6 @@ Tecnologias
 * SQL
 * Git/GitHub
 
-Objetivo
-
-Buscando oportunidades de estágio para aprender, contribuir e crescer na área de tecnologia.
 
 Contato
 
