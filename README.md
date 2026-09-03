@@ -14,6 +14,7 @@ Tecnologias
 * JavaScript
 * SQL
 * Git/GitHub
+* Java
 
 
 Contato
